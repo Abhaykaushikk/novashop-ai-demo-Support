@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NovaShop | Customer Support Demo</title>
+  <style>
+    :root { font-family: system-ui, Arial, sans-serif; color:#17233c; background:#f4f7fc; }
+    * { box-sizing:border-box; }
+    body { margin:0; }
+    header { background:#13284e; color:white; padding:22px max(20px, calc((100% - 950px)/2)); }
+    .brand { font-size:23px; font-weight:800; letter-spacing:.2px; }
+    main { max-width:950px; margin:auto; padding:36px 20px 80px; }
+    .hero { background:linear-gradient(125deg,#2455bd,#593fc1); color:white; border-radius:22px; padding:40px 30px; }
+    h1 { margin:0 0 12px; font-size:clamp(28px,5vw,42px); }
+    .hero p { max-width:650px; line-height:1.6; }
+    .badge { display:inline-block; background:#dce9ff; color:#163a7a; border-radius:30px; padding:7px 13px; font-weight:700; font-size:13px; }
+    h2 { margin-top:36px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .card { background:white; border:1px solid #e2e7f0; border-radius:16px; padding:20px; box-shadow:0 4px 18px #13284e0a; }
+    .card h3 { margin:0 0 8px; }
+    .card p, details p { color:#42516b; line-height:1.55; }
+    details { background:white; margin:10px 0; padding:17px; border-radius:12px; border:1px solid #e2e7f0; }
+    summary { cursor:pointer; font-weight:650; }
+    .chat { background:white; padding:20px; border-radius:18px; border:1px solid #dce3f0; }
+    .notice { font-size:14px; color:#516078; line-height:1.6; }
+    a { color:#164db3; }
+    footer { text-align:center; color:#65738a; padding:20px; font-size:13px; }
+  </style>
+  <!-- AI Connect web component, loaded from the project's published npm package. -->
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements/dist/aiconnect-elements.js"></script>
+</head>
+<body>
+  <header><div class="brand">NovaShop <span style="font-size:13px;font-weight:400">/ Help Center</span></div></header>
+  <main>
+    <section class="hero">
+      <span class="badge">Customer support demo</span>
+      <h1>How can we help you today?</h1>
+      <p>Browse common questions or connect your own AI account to ask our support assistant general questions.</p>
+    </section>
+    <h2>Popular topics</h2>
+    <div class="grid">
+      <article class="card"><h3>📦 Orders</h3><p>Learn where to find your order details and tracking information.</p></article>
+      <article class="card"><h3>↩️ Returns</h3><p>Understand the steps to request help with a return.</p></article>
+      <article class="card"><h3>🚚 Delivery</h3><p>Find general information about shipping updates.</p></article>
+    </div>
+    <h2>Frequently asked questions</h2>
+    <details><summary>How do I track an order?</summary><p>In a real store, open your order confirmation email or account order history to find a tracking link. This demo has no order database.</p></details>
+    <details><summary>Can I return an item?</summary><p>Return eligibility depends on the store's published policy. This fictional demo does not process returns or set real return deadlines.</p></details>
+    <details><summary>What if my delivery is delayed?</summary><p>Check the carrier's latest tracking update, then contact the retailer using its official support channel if needed.</p></details>
+    <h2>Ask the AI support assistant</h2>
+    <section class="chat">
+      <p class="notice">Connect your AI Wallet to chat. The assistant answers general support questions; it cannot look up real orders, issue refunds, or access private account data.</p>
+      <aiconnect-chat variant="inline" heading="NovaShop AI Assistant" system="You are a helpful assistant for a fictional online shop named NovaShop. Explain that this is a demonstration. Answer general shopping support questions concisely. Do not invent store policies, prices, delivery dates, order status, or refund decisions. You have no access to orders, customer records or live store tools. For account-specific help, advise contacting the actual retailer through its official support channel." suggestions='["How can I track a package?","What should I check before requesting a return?","What do I do if delivery is late?"]'></aiconnect-chat>
+    </section>
+    <p class="notice">Independent demonstration by GitHub user Abhaykaushikk. NovaShop is fictional. This is not an official TensorPass website or a live customer support service.</p>
+  </main>
+  <footer>NovaShop demo • Built to explore TensorPass AI Connect</footer>
+</body>
+</html>
